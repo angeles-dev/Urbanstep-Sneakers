@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Zapatilla Running Roja",
+    "precio": 120000,
+    "imagen": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": 2,
+    "nombre": "Zapatilla Urbana Blanca",
+    "precio": 98000,
+    "imagen": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400"
+  },
+  {
+    "id": 3,
+    "nombre": "Zapatilla Clásica Negra",
+    "precio": 89000,
+    "imagen": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400"
+  }
+]
